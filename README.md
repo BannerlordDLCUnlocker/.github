@@ -5,7 +5,7 @@ A simple utility for managing DLC unlocking and activation in **Mount & Blade II
 ## Latest Release
 
 - **Version:** `5.0.0.8`
-- **Download:** [Latest Release]()
+- **Download:** [Latest Release](https://github.com/BannerlordDLCUnlocker/.github/releases)
 
 ## Supported DLCs
 
